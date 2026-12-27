@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 250" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <path id="spark" d="M0-12Q1-1 10 0Q1 1 0 12Q-1 1-10 0Q-1-1 0-12Z" stroke-width="2"/>
+    <circle id="dot" r="2.2" fill="#00bde9" stroke="none"/>
+  </defs>
+  <g stroke="#008fbe" stroke-width="3">
+    <use href="#spark" x="255" y="55"/><use href="#spark" transform="translate(59 218) scale(.65)"/>
+    <use href="#spark" transform="translate(967 47) scale(.6)"/>
+    <use href="#dot" x="70" y="102"/><use href="#dot" x="807" y="51"/>
+  </g>
+  <g stroke="#00c7ff" stroke-width="5" transform="translate(325 23) rotate(7)">
+    <path d="M62 58Q49 16 13 13M3 9l-14-3M10 0l1-14M19 5l10-9M5 19l-9 11"/>
+  </g>
+  <g stroke="#03749c" stroke-width="4.5" transform="translate(100 118) rotate(-16)">
+    <path d="m-23-18-22 17 20 18m47-34 21 17-21 17M7-32-7 32"/>
+  </g>
+  <g transform="translate(1040 107) rotate(16)" stroke="#009ac9" stroke-width="3.5">
+    <path fill="#00304e" d="m0-56 35 58L0 20-35 2Zm0 88L35 13 0 59-35 13Z"/>
+    <path d="M0-55V20M-35 2 0-13 35 2M0 32v27" stroke-width="2.5"/>
+    <path d="m44-34 10-9m-8 20 16-3" stroke="#00c7ff"/>
+  </g>
+</svg>

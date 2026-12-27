@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="theme-color" content="#000a1f">
+  <link rel="canonical" href="https://axshivam.github.io{{url}}">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="https://axshivam.github.io{{url}}">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/assets/art/helmet.svg">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/type/be-vietnam-pro-latin-700-normal.woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/site.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M14 3h7v7M21 3 10 14m0-10H4v16h16v-6"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a href="/" class="brand"><img width="48" height="48" src="/assets/art/helmet.svg" alt="">Shiv Sharma</a>
+    <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menu</button>
+    <nav aria-label="Main" id="navigation">
+      {{links}}
+      <a href="#contact">Contact</a>
+      <a class="button resume" href="/Shiv_Sharma_Resume.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Resume</a>
+    </nav>
+  </header>
+  <main id="main">
+{{body}}
+  </main>
+  <footer>
+    <div id="contact">
+      <div>
+        <h2>Let’s get in <em>touch.</em></h2>
+        <p>Have a project in mind or a question about my work? Send me a message or email me directly.</p>
+        <a class="inline" href="mailto:{{email}}">{{email}}</a>
+      </div>
+      <form method="post" action="https://formsubmit.co/{{email}}">
+        <input type="hidden" name="_subject" value="New message from Shiv Sharma’s portfolio">
+        <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
+        <label>Name<input name="name" required autocomplete="name" maxlength="100" placeholder="Your name"></label>
+        <label>Email<input type="email" name="email" required autocomplete="email" maxlength="254" placeholder="you@example.com"></label>
+        <label class="message">Message<textarea name="message" required rows="5" maxlength="5000" placeholder="What would you like to talk about?"></textarea></label>
+        <button class="button" type="submit">Send message <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <p role="status"></p>
+      </form>
+    </div>
+    <div class="foot">
+      <div>
+        <a href="/" class="brand"><img loading="lazy" width="40" height="40" src="/assets/art/helmet.svg" alt="">Shiv Sharma</a>
+        <p>Blockchain engineer · India</p>
+      </div>
+      <div><h3>Pages</h3>{{links}}</div>
+      <div><h3>Connect</h3>
+        <a href="https://github.com/axshivam">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/axshivam/">LinkedIn ↗</a>
+        <a href="https://x.com/axshivam">X ↗</a>
+      </div>
+      <div><h3>Resume</h3>
+        <a href="/Shiv_Sharma_Resume.pdf">View PDF ↗</a>
+        <a href="/Shiv_Sharma_Resume.pdf" download>Download PDF ↓</a>
+      </div>
+    </div>
+    <div class="credit"><span>© Shiv Sharma. All rights reserved.</span><a href="https://github.com/axshivam/axshivam.github.io">View source ↗</a></div>
+  </footer>
+</body>
+</html>

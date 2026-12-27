@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 208" fill="none" stroke="#07496a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <defs><linearGradient id="front" x2="0" y2="1"><stop stop-color="#63e0ff"/><stop offset="1" stop-color="#139deb"/></linearGradient></defs>
+  <g transform="rotate(-9 180 110)">
+    <path fill="#287eca" d="M91 152V52q0-11 11-11h47l17 17h79q11 0 11 11v89H93Z"/>
+    <g transform="rotate(18 191 85)">
+      <rect x="137" y="28" width="107" height="95" rx="9" fill="white"/>
+      <rect x="147" y="38" width="87" height="61" rx="3" stroke-width="2" fill="#b7f1ff"/>
+      <circle cx="210" cy="54" r="8" fill="#ffcd52" stroke-width="2"/>
+      <path d="m147 84 27-25 26 24 14-12 20 17v11h-87Z" stroke-width="2" fill="#2bcdae"/>
+    </g>
+    <path d="m91 156 9-62q1-11 13-11h148q13 0 10 14l-9 65q-2 12-15 12H105q-16 0-14-18Z" fill="url(#front)"/>
+    <path stroke="white" d="M110 104q0-10 8-10h29" opacity=".8" stroke-width="4"/>
+    <path d="M161 149h43c28 0 26-31 5-32-9-28-44-23-46 2-21 0-23 30-2 30Z" fill="white"/>
+    <path d="M184 140v-22m-10 10 10-10 10 10"/>
+  </g>
+  <path d="m69 82-13-5m20-5-8-12m209-12 12-9m-8 21 16-2" stroke-width="4"/>
+</svg>
